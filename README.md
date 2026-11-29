@@ -16,6 +16,7 @@
 | ทุกหลักสูตร | Git, GitHub และ Markdown (Week 05) | [common/git-github-markdown.md](common/git-github-markdown.md) |
 | ทุกหลักสูตร | คู่มือแก้ปัญหาพื้นฐาน (Shell, USB/Port, PATH, Doctor) | [common/troubleshooting.md](common/troubleshooting.md) |
 | ทุกหลักสูตร | ตัวอย่าง `AGENTS.md` และ Prompt Template สำหรับ AI agent | [common/ai-agent-templates.md](common/ai-agent-templates.md) |
+| ทุกหลักสูตร | **Mini-Project #2** — dataset เสียงคำสั่ง 5 คำ และท่าทาง IMU 5 ท่า | [mini-project-2/](mini-project-2/README.md) |
 
 ## วิธีอ่าน
 - แต่ละบทมีโครงเดียวกัน: เรียนอะไร → ทำไมสำคัญ → แนวคิดหลัก (มีแผนภาพ) → ขั้นตอนลงมือ → ปัญหาที่พบบ่อย → คำศัพท์ → แหล่งอ้างอิง
@@ -28,7 +29,8 @@
 ├── common/            เนื้อหาที่ใช้ร่วมกัน: คำศัพท์, Git/GitHub/Markdown
 ├── nd1/               ND1 — Edge AI & AIoT
 ├── nd2/               ND2 — GUI/HMI
-└── nd3/               ND3 — AI & Digital Twin
+├── nd3/               ND3 — AI & Digital Twin
+└── mini-project-2/    Mini-Project #2 — dataset เสียงและ IMU
 ```
 
 ## ที่มาและหมายเหตุ
